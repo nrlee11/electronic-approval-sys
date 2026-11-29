@@ -34,7 +34,7 @@ const Header: React.FC<HeaderProps> = ({ user }) => {
     <header className="h-14 bg-brand-blue1 text-brand-blue1-foreground flex items-center justify-between px-6 z-30 fixed top-0 left-0 right-0">
       <div className="flex items-center gap-8">
         <h1 className="flex items-center">
-          <a href="/" className="relative">
+          <a href="/electronic-approval-sys/" className="relative">
             {/* 백라이트 */}
             <span className="absolute inset-[-8px] rounded-full bg-white/30 blur-md"></span>
 
